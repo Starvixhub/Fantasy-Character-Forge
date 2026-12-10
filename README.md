@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="Fantasy%20Character%20Forge-Cover.png" alt="Fantasy Character Forge" width="100%">
+</p>
+
+
 # Fantasy Character Forge | STARVIXHUB
 
 **An interactive fantasy character creator featuring customizable heroes, legendary equipment, elemental magic, and a live SVG character preview.**
